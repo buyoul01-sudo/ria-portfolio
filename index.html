@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 PORTFOLIO 김리아</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="myStyle.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body id="top">
+  <header>
+    <div id="container">
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <button type="button" class="nav-link" data-nav="main">main</button>
+        <button type="button" class="nav-link" data-nav="introduction">About me</button>
+        <button type="button" class="nav-link" data-nav="works">Projects</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Scaled 1920px Design Stage -->
+  <div id="stage-outer" class="stage-outer">
+    <div id="stage-scaler" class="stage-scaler">
+
+      <!-- ==================== MAIN PAGE (46:210) ==================== -->
+      <main id="view-main" class="page-view is-active" data-page="main" style="height: 5248px;">
+        <!-- Hero Claw Machine Section -->
+        <section id="section-hero" class="hero-section">
+          <!-- Back layer (image 26) -->
+          <div class="hero-bg">
+            <img src="assets/main-bg-back.png" alt="인형뽑기 배경" draggable="false" />
+          </div>
+
+          <!-- Hero Typography -->
+          <p class="hero-year">2026</p>
+          <h1 class="hero-title">PORTFOLIO</h1>
+          <p class="hero-sub hero-sub-1">graphic design</p>
+          <p class="hero-sub hero-sub-2">illustration</p>
+          <p class="hero-sub hero-sub-3">game</p>
+
+          <!-- Crane (크레인) — behind machine cabinet -->
+          <div id="hero-claw" class="hero-claw" aria-hidden="true">
+            <div class="crop-wrap">
+              <img src="assets/main-crane.png" alt="크레인" draggable="false"
+                   style="height: 100%; left: -527.27%; top: 0%; width: 831.17%;" />
+            </div>
+          </div>
+
+          <!-- Doll (나인형) — behind machine cabinet so it disappears when dropped -->
+          <div id="hero-doll" class="hero-doll" aria-hidden="true">
+            <div class="crop-wrap">
+              <img src="assets/main-doll.png" alt="나인형" draggable="false"
+                   style="height: 238.94%; left: -243.34%; top: -80.31%; width: 433.41%;" />
+            </div>
+          </div>
+
+          <!-- Front Machine Frame (기계) -->
+          <div class="hero-machine" aria-hidden="true">
+            <img src="assets/main-machine.png" alt="인형뽑기 기계" draggable="false" />
+          </div>
+
+          <!-- Interactive Joystick (조이스틱) -->
+          <div id="hero-joystick" class="hero-joystick" role="slider" aria-label="조이스틱 좌우 드래그" aria-valuemin="-45" aria-valuemax="45" aria-valuenow="0" tabindex="0">
+            <div class="crop-wrap">
+              <img src="assets/main-joystick.png" alt="조이스틱" draggable="false"
+                   style="height: 507.04%; left: -1149.15%; top: -371.83%; width: 1627.12%;" />
+            </div>
+          </div>
+
+          <!-- Interactive Button (버튼) -->
+          <button type="button" id="hero-button" class="hero-button" aria-label="인형 떨어뜨리기 및 다시 뽑기 버튼">
+            <span class="crop-wrap">
+              <img src="assets/main-button.png" alt="버튼" draggable="false"
+                   style="height: 1255.81%; left: -1117.78%; top: -1118.6%; width: 1422.22%;" />
+            </span>
+          </button>
+        </section>
+
+        <p class="figma-hint" style="left: 1176px; top: 1179px; width: 384px; text-align: right;">조이스틱을 좌우로 드래그하고, 버튼을 눌러보세요!</p>
+
+        <!-- About Me Section -->
+        <section id="section-about" class="about-section">
+          <h2 class="section-heading-64" style="left: 360px; top: 1335px;">About Me</h2>
+
+          <!-- Profile Photo -->
+          <div class="about-photo">
+            <div class="crop-wrap">
+              <img src="assets/about-profile.png" alt="김리아 프로필 사진"
+                   style="height: 227.82%; left: -12.68%; top: -49.95%; width: 128.26%;" />
+            </div>
+          </div>
+
+          <h3 class="about-name">김리아</h3>
+
+          <div class="about-intro-body">
+            <p>한경국립대에 재학중인 3학년 학생입니다.</p>
+            <p>캐릭터디지인과 일러스레이션, 게임개발에</p>
+            <p>관심이 많습니다.</p>
+            <p>앞으로도 많은 것에 도전해보고 싶어요!</p>
+          </div>
+
+          <div class="about-contact">
+            <p class="contact-label">instagram</p>
+            <p class="indent">@kim_bacteria_333</p>
+            <p class="spacer">&nbsp;</p>
+            <p class="contact-label">mail</p>
+            <p class="indent">buyoul01@gamil.com</p>
+          </div>
+
+          <!-- Skills -->
+          <h3 class="about-skill-title">skill</h3>
+
+          <img class="skill-icon" style="top: 2147px;" src="assets/skill-csp.png" alt="Clip Studio Paint" />
+          <div class="skill-track" style="top: 2174px;"><div class="skill-fill" style="width: 339px;"></div></div>
+
+          <img class="skill-icon" style="top: 2251px;" src="assets/skill-ai.png" alt="Adobe Illustrator" />
+          <div class="skill-track" style="top: 2278px;"><div class="skill-fill" style="width: 284px;"></div></div>
+
+          <img class="skill-icon" style="top: 2355px;" src="assets/skill-ps.png" alt="Adobe Photoshop" />
+          <div class="skill-track" style="top: 2382px;"><div class="skill-fill" style="width: 184px;"></div></div>
+
+          <img class="skill-icon" style="top: 2459px;" src="assets/skill-pr.png" alt="Adobe Premiere Pro" />
+          <div class="skill-track" style="top: 2486px;"><div class="skill-fill" style="width: 184px;"></div></div>
+
+          <img class="skill-icon" style="top: 2563px;" src="assets/skill-c4d.png" alt="Cinema 4D" />
+          <div class="skill-track" style="top: 2590px;"><div class="skill-fill" style="width: 68px;"></div></div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="section-projects" class="projects-section">
+          <h2 class="section-heading-64" style="left: 360px; top: 2754px;">projects</h2>
+
+          <!-- 5캐릭터 -> Page 5 -->
+          <button type="button" class="project-char char-5" data-project="5" aria-label="프로젝트 5: 홍수에서 살아남기 보기">
+            <span class="char-5-inner">
+              <img src="assets/char-5.png" alt="5번 프로젝트 캐릭터" />
+            </span>
+            <span class="project-label">홍수에서 살아남기</span>
+          </button>
+
+          <!-- 3캐릭터 -> Page 3 -->
+          <button type="button" class="project-char char-3" data-project="3" aria-label="프로젝트 3: 파밍믹 스티커 일러스트 보기">
+            <img src="assets/char-3.png" alt="3번 프로젝트 캐릭터" />
+            <span class="project-label">파밍믹 스티커 일러스트</span>
+          </button>
+
+          <!-- 4캐릭터 -> Page 4 -->
+          <button type="button" class="project-char char-4" data-project="4" aria-label="프로젝트 4: 타이포그래피2 쥐구멍체 보기">
+            <img src="assets/char-4.png" alt="4번 프로젝트 캐릭터" />
+            <span class="project-label">타이포그래피2 쥐구멍체</span>
+          </button>
+
+          <!-- 2캐릭터 (46:250) -> Page 2 -->
+          <button type="button" class="project-char char-2" data-project="2" aria-label="프로젝트 2: 전기톱 키우기 보기">
+            <img src="assets/char-2.png" alt="2번 프로젝트 캐릭터" />
+            <span class="project-label">전기톱 키우기</span>
+          </button>
+
+          <!-- 1캐릭터 (47:279) -> Page 1 -->
+          <button type="button" class="project-char char-1" data-project="1" aria-label="프로젝트 1: 컴공과 키우기 보기">
+            <span class="crop-wrap">
+              <img src="assets/char-1.png" alt="1번 프로젝트 캐릭터"
+                   style="height: 294.84%; left: -57.4%; top: -106.88%; width: 212.59%;" />
+            </span>
+            <span class="project-label">컴공과 키우기</span>
+          </button>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+          <div class="footer-message">
+            <p>작업 제안이나 궁금한 점이 있다면 언제든 연락해 주세요.</p>
+            <p>2026 김리아. All rights reserved.</p>
+          </div>
+          <div class="footer-labels">
+            <p>e-mail</p>
+            <p>tel</p>
+          </div>
+          <div class="footer-values">
+            <p>buyoul01@gmail.com</p>
+            <p>+82 10-9857-1030</p>
+          </div>
+        </footer>
+      </main>
+
+      <!-- ==================== PROJECT 1 PAGE (46:8) ==================== -->
+      <article id="view-project-1" class="page-view" data-page="1" style="height: 8900px;">
+        <h1 class="proj-title" style="left: 360px; top: 176px; width: 1020px;">
+          <span>2025-2 미니게임</span>
+          <span>&lt;컴공과 키우기&gt;</span>
+        </h1>
+
+        <span class="proj-tag" style="left: 360px; top: 388px; width: 176px;">illustration</span>
+        <span class="proj-tag" style="left: 552px; top: 388px; width: 204px;">3D Modeling</span>
+        <span class="proj-tag" style="left: 772px; top: 388px; width: 112px;">Game</span>
+
+        <p class="proj-date" style="left: 360px; top: 472px;">제작기간 2025.4.1 ~ 2025.8.31</p>
+        <p class="proj-desc" style="left: 360px; top: 598px; width: 690px;">
+          게임개발 동아리 파밍에서 &lt;컴공과 키우기&gt;제작에 참여하였습니다. 플레이어캐릭터, ui, 배경제작에 참여하였습니다.
+        </p>
+        <p class="proj-tools" style="left: 360px; top: 970px; width: 690px;">
+          CLIP STUDIO PAINT / Cinema 4D / Adobe Photoshop
+        </p>
+
+        <!-- Hero Character -->
+        <div class="abs-box" style="left: 982px; top: 152px; width: 578px; height: 741px;">
+          <div class="crop-wrap">
+            <img src="assets/char-1.png" alt="컴공과 키우기 캐릭터"
+                 style="height: 294.84%; left: -57.4%; top: -106.88%; width: 212.59%;" />
+          </div>
+        </div>
+
+        <h2 class="works-heading" style="left: 360px; top: 1384px;">Works</h2>
+
+        <!-- 플레이화면 (3+2 grid matching updated Figma) -->
+        <h3 class="sub-heading" style="left: 462px; top: 1620px;">플레이화면</h3>
+        <img class="abs-img" style="left: 462px; top: 1701px; width: 316px; height: 639px;" src="assets/p1-play-1.png" alt="플레이화면 1" />
+        <img class="abs-img" style="left: 802px; top: 1701px; width: 316px; height: 639px;" src="assets/p1-play-2.png" alt="플레이화면 2" />
+        <img class="abs-img" style="left: 1142px; top: 1701px; width: 316px; height: 639px;" src="assets/p1-play-3.png" alt="플레이화면 3" />
+        <img class="abs-img" style="left: 462px; top: 2384px; width: 316px; height: 639px;" src="assets/p1-play-5.png" alt="플레이화면 4" />
+        <img class="abs-img" style="left: 802px; top: 2384px; width: 316px; height: 639px;" src="assets/p1-play-4.png" alt="플레이화면 5" />
+
+        <!-- 캐릭터 시트(스케치) -->
+        <h3 class="sub-heading" style="left: 462px; top: 3291px;">캐릭터 시트(스케치)</h3>
+        <img class="abs-img" style="left: 462px; top: 3371px; width: 996px; height: 615px;" src="assets/p1-sketch.png" alt="캐릭터 시트 스케치" />
+        <p class="body-caption" style="left: 462px; top: 4005px; width: 996px;">
+          보스 몬스터의 설정과 스킬, 생김새를 스케치하였습니다.
+        </p>
+
+        <!-- UX/UI 아이콘 -->
+        <h3 class="sub-heading" style="left: 462px; top: 4309px;">UX/UI 아이콘</h3>
+        <img class="abs-img" style="left: 453px; top: 4418px; width: 198px; height: 193px;" src="assets/p1-ui-timer.png" alt="타이머 UI" />
+        <div class="abs-box" style="left: 661px; top: 4419px; width: 195px; height: 102px;">
+          <div class="crop-wrap">
+            <img src="assets/p1-ui-home.png" alt="홈으로 버튼"
+                 style="height: 629.92%; left: -19.67%; top: -453.15%; width: 186.34%;" />
+          </div>
+        </div>
+        <div class="abs-box" style="left: 650px; top: 4509px; width: 213.432px; height: 106px;">
+          <div class="crop-wrap">
+            <img src="assets/p1-ui-start.png" alt="게임시작 버튼"
+                 style="height: 629.73%; left: -38.97%; top: -474.32%; width: 175.92%;" />
+          </div>
+        </div>
+        <img class="abs-img" style="left: 863px; top: 4416px; width: 601px; height: 101px;" src="assets/p1-ui-hp.png" alt="체력바 UI" />
+        <img class="abs-img" style="left: 870px; top: 4526px; width: 594px; height: 100px;" src="assets/p1-ui-bosshp.png" alt="보스 체력바 UI" />
+        <img class="abs-img" style="left: 453px; top: 4611px; width: 166px; height: 296px;" src="assets/p1-ui-howto.png" alt="게임방법 설명 UI" />
+        <img class="abs-img" style="left: 619px; top: 4611px; width: 166px; height: 296px;" src="assets/p1-ui-story1.png" alt="스토리 설명 UI 1" />
+        <img class="abs-img" style="left: 785px; top: 4611px; width: 166px; height: 296px;" src="assets/p1-ui-story2.png" alt="스토리 설명 UI 2" />
+        <div class="abs-box" style="left: 951px; top: 4648px; width: 225px; height: 212px;">
+          <div class="crop-wrap">
+            <img src="assets/p1-ui-retry.png" alt="다시하기 버튼"
+                 style="height: 703.12%; left: -233.18%; top: -508.44%; width: 372.24%;" />
+          </div>
+        </div>
+        <img class="abs-img" style="left: 1152px; top: 4616px; width: 330px; height: 269px;" src="assets/p1-ui-panel.png" alt="게임 UI 패널" />
+        <p class="body-caption" style="left: 462px; top: 4898px; width: 996px;">
+          체력바, 게임설명, 타이머 등 다양한 UX/UI 소스를 제작하였습니다.
+        </p>
+
+        <!-- 3D 모델 -->
+        <h3 class="sub-heading" style="left: 462px; top: 5056px;">3D 모델</h3>
+
+        <p class="sub-heading" style="left: 564px; top: 5161px; width: 326px;">캐릭터1 (스테이지2 보스)</p>
+        <div class="viewer-3d-box" style="left: 564px; top: 5225px; width: 384px; height: 480px;" data-model="models/2th-boss.fbx">
+          <div class="viewer-3d-hud">
+            <span class="hud-title">드래그하여 360° 회전</span>
+          </div>
+          <div class="viewer-3d-canvas"></div>
+          <div class="viewer-3d-status">3D 모델 불러오는 중...</div>
+        </div>
+
+        <p class="sub-heading" style="left: 972px; top: 5161px; width: 330px;">캐릭터2 (스테이지3 보스)</p>
+        <div class="viewer-3d-box" style="left: 972px; top: 5225px; width: 384px; height: 480px;" data-model="models/3th-boss.fbx">
+          <div class="viewer-3d-hud">
+            <span class="hud-title">드래그하여 360° 회전</span>
+          </div>
+          <div class="viewer-3d-canvas"></div>
+          <div class="viewer-3d-status">3D 모델 불러오는 중...</div>
+        </div>
+
+        <p class="sub-heading" style="left: 564px; top: 5887px; width: 290px;">배경1 (스테이지1)</p>
+        <div class="viewer-3d-box" style="left: 564px; top: 5954px; width: 894px; height: 534px;" data-model="models/stage1.fbx">
+          <div class="viewer-3d-hud">
+            <span class="hud-title">드래그하여 360° 회전</span>
+          </div>
+          <div class="viewer-3d-canvas"></div>
+          <div class="viewer-3d-status">3D 모델 불러오는 중...</div>
+        </div>
+
+        <p class="sub-heading" style="left: 564px; top: 6600px; width: 290px;">배경2 (스테이지2)</p>
+        <div class="viewer-3d-box" style="left: 564px; top: 6662px; width: 894px; height: 534px;" data-model="models/stage2.fbx">
+          <div class="viewer-3d-hud">
+            <span class="hud-title">드래그하여 360° 회전</span>
+          </div>
+          <div class="viewer-3d-canvas"></div>
+          <div class="viewer-3d-status">3D 모델 불러오는 중...</div>
+        </div>
+
+        <p class="sub-heading" style="left: 564px; top: 7313px; width: 290px;">배경3 (스테이지4)</p>
+        <div class="viewer-3d-box" style="left: 564px; top: 7375px; width: 894px; height: 534px;" data-model="models/stage4.fbx">
+          <div class="viewer-3d-hud">
+            <span class="hud-title">드래그하여 360° 회전</span>
+          </div>
+          <div class="viewer-3d-canvas"></div>
+          <div class="viewer-3d-status">3D 모델 불러오는 중...</div>
+        </div>
+
+        <!-- Download Button -->
+        <a class="download-btn" style="left: 1193px; top: 8328px;"
+           href="https://drive.google.com/file/d/1IUSnJaVxQ88047txQ4EERUpDu8L1koGS/view"
+           target="_blank" rel="noopener noreferrer">
+          게임 다운로드 받기
+        </a>
+
+        <footer class="site-footer">
+          <div class="footer-message">
+            <p>작업 제안이나 궁금한 점이 있다면 언제든 연락해 주세요.</p>
+            <p>2026 김리아. All rights reserved.</p>
+          </div>
+          <div class="footer-labels">
+            <p>e-mail</p>
+            <p>tel</p>
+          </div>
+          <div class="footer-values">
+            <p>buyoul01@gmail.com</p>
+            <p>+82 10-9857-1030</p>
+          </div>
+        </footer>
+      </article>
+
+      <!-- ==================== PROJECT 2 PAGE (46:66) ==================== -->
+      <article id="view-project-2" class="page-view" data-page="2" style="height: 6860px;">
+        <h1 class="proj-title" style="left: 360px; top: 176px; width: 1020px;">
+          <span>게임잼</span>
+          <span>&lt;전기톱 키우기&gt;</span>
+        </h1>
+
+        <span class="proj-tag" style="left: 360px; top: 388px; width: 176px;">illustration</span>
+        <span class="proj-tag" style="left: 552px; top: 388px; width: 180px;">animation</span>
+        <span class="proj-tag" style="left: 748px; top: 388px; width: 112px;">Game</span>
+
+        <p class="proj-date" style="left: 360px; top: 472px;">제작기간 2025.10.20</p>
+        <p class="proj-desc" style="left: 351px; top: 598px; width: 690px;">
+          24시간 게임잼에 참여하여 &lt;전기톱 키우기&gt;를 제작하였습니다. 전기톱 일러스트, 애니메이션, 캐릭터 디자인 등에 참여하였습니다.
+        </p>
+        <p class="proj-tools" style="left: 360px; top: 970px; width: 690px;">
+          CLIP STUDIO PAINT / Adobe Illustrator
+        </p>
+
+        <img class="abs-img" style="left: 942px; top: 50px; width: 696px; height: 984px;" src="assets/char-2.png" alt="전기톱 키우기 대표 일러스트" />
+
+        <h2 class="works-heading" style="left: 360px; top: 1384px;">Works</h2>
+
+        <!-- 플레이화면 -->
+        <h3 class="sub-heading" style="left: 462px; top: 1537px;">플레이화면</h3>
+        <img class="abs-img" style="left: 666px; top: 1643px; width: 317px; height: 688px;" src="assets/p2-play-1.png" alt="전기톱 키우기 플레이화면 1" />
+        <img class="abs-img" style="left: 1041px; top: 1643px; width: 315px; height: 688px;" src="assets/p2-play-2.png" alt="전기톱 키우기 플레이화면 2" />
+
+        <!-- 전기톱 애니메이션 Carousel -->
+        <h3 class="sub-heading" style="left: 462px; top: 2441px;">전기톱 애니메이션</h3>
+        <p id="saw-carousel-label" class="carousel-caption" style="left: 564px; top: 2500px;">7레벨 전기톱 - 고양이</p>
+        <div id="saw-carousel" class="center-carousel" style="top: 2560px; height: 670px;" data-initial="6">
+          <div class="carousel-track"></div>
+        </div>
+        <p class="figma-hint" style="left: 462px; top: 3242px;">드래그로 둘러보기</p>
+
+        <!-- 보스 몬스터 일러스트 Carousel -->
+        <h3 class="sub-heading" style="left: 462px; top: 3358px;">보스 몬스터 일러스트</h3>
+        <p id="boss-carousel-label" class="carousel-caption" style="left: 564px; top: 3417px;">6레벨보스 - 야자수</p>
+        <div id="boss-carousel" class="center-carousel" style="top: 3420px; height: 620px;" data-initial="5">
+          <div class="carousel-track"></div>
+        </div>
+        <p class="figma-hint" style="left: 462px; top: 4045px;">드래그로 둘러보기</p>
+
+        <!-- 나무 일러스트 Carousel -->
+        <h3 class="sub-heading" style="left: 462px; top: 4230px;">나무 일러스트</h3>
+        <p id="tree-carousel-label" class="carousel-caption" style="left: 564px; top: 4289px;">6레벨 나무 - 벚꽃나무</p>
+        <div id="tree-carousel" class="center-carousel" style="top: 4292px; height: 620px;" data-initial="5">
+          <div class="carousel-track"></div>
+        </div>
+        <p class="figma-hint" style="left: 462px; top: 4917px;">드래그로 둘러보기</p>
+
+        <!-- 팀로고 -->
+        <h3 class="sub-heading" style="left: 462px; top: 5102px;">팀로고</h3>
+        <img class="abs-img" style="left: 462px; top: 5235px; width: 588px; height: 588px;" src="assets/p2-logo.png" alt="팀로고 잘독온치킨" />
+        <div class="body-caption" style="left: 1074px; top: 5235px; width: 384px;">
+          <p>게임잼 진행도중 있었던 에피소드를 바탕으로 팀 로고를 구성해보았습니다.</p>
+          <p style="margin-top: 24px;">전체적으로 심플하게 디자인 하였습니다.</p>
+        </div>
+
+        <!-- Download Button -->
+        <a class="download-btn" style="left: 1193px; top: 6250px;"
+           href="https://m.onestore.co.kr/v2/ko-kr/app/0001002729"
+           target="_blank" rel="noopener noreferrer">
+          게임 다운로드 받기
+        </a>
+
+        <footer class="site-footer">
+          <div class="footer-message">
+            <p>작업 제안이나 궁금한 점이 있다면 언제든 연락해 주세요.</p>
+            <p>2026 김리아. All rights reserved.</p>
+          </div>
+          <div class="footer-labels">
+            <p>e-mail</p>
+            <p>tel</p>
+          </div>
+          <div class="footer-values">
+            <p>buyoul01@gmail.com</p>
+            <p>+82 10-9857-1030</p>
+          </div>
+        </footer>
+      </article>
+
+      <!-- ==================== PROJECT 3 PAGE (46:124) ==================== -->
+      <article id="view-project-3" class="page-view" data-page="3" style="height: 3584px;">
+        <h1 class="proj-title" style="left: 360px; top: 176px; width: 1020px;">
+          <span>파밍믹 스티커</span>
+          <span>일러스트제작</span>
+        </h1>
+
+        <span class="proj-tag" style="left: 360px; top: 388px; width: 176px;">illustration</span>
+
+        <p class="proj-date" style="left: 365px; top: 472px;">제작기간 2025.2.10 ~ 2025.3.15</p>
+        <div class="proj-desc" style="left: 360px; top: 598px; width: 690px;">
+          <p>게임개발 동아리 파밍의 마스코트 파밍믹 굿즈 스티커의</p>
+          <p>일러스트 제작을 맡았습니다.</p>
+        </div>
+        <p class="proj-tools" style="left: 360px; top: 970px; width: 690px;">Adobe Illustrator</p>
+
+        <img class="abs-img" style="left: 825px; top: 118px; width: 858px; height: 858px;" src="assets/p3-sticker-6.png" alt="파밍믹 대표 스티커" />
+
+        <h2 class="works-heading" style="left: 360px; top: 1384px;">Works</h2>
+
+        <!-- 일러스트 (Interactive Click 2x In-Place Grid) -->
+        <h3 class="sub-heading" style="left: 462px; top: 1527px;">일러스트</h3>
+        <p id="sticker-caption" class="body-caption" style="left: 870px; top: 1626px; width: 384px;">디자인중..</p>
+
+        <div id="sticker-grid" class="sticker-grid">
+          <div class="sticker-card" data-label="기획중..">
+            <img src="assets/p3-sticker-2.png" alt="파밍믹 스티커 2" />
+          </div>
+          <div class="sticker-card" data-label="코딩중..">
+            <img src="assets/p3-sticker-1.png" alt="파밍믹 스티커 1" />
+          </div>
+          <div class="sticker-card is-expanded" data-label="디자인중..">
+            <img src="assets/p3-sticker-3.png" alt="파밍믹 스티커 3" />
+          </div>
+          <div class="sticker-card" data-label="GAME OVER">
+            <img src="assets/p3-sticker-4.png" alt="파밍믹 스티커 4" />
+          </div>
+          <div class="sticker-card" data-label="빡침!">
+            <img src="assets/p3-sticker-7.png" alt="파밍믹 스티커 7" />
+          </div>
+          <div class="sticker-card" data-label="CHEERS!">
+            <img src="assets/p3-sticker-5.png" alt="파밍믹 스티커 5" />
+          </div>
+          <div class="sticker-card" data-label="Boo!">
+            <img src="assets/p3-sticker-6.png" alt="파밍믹 스티커 6" />
+          </div>
+        </div>
+
+        <p class="figma-hint" style="left: 462px; top: 2129px;">클릭해보세요!</p>
+
+        <!-- 목업 (image 25) -->
+        <h3 class="sub-heading" style="left: 462px; top: 2235px;">목업</h3>
+        <img class="abs-img" style="left: 466px; top: 2381px; width: 1088px; height: 711px;" src="assets/p3-mockup-new.png" alt="파밍믹 스티커 목업" />
+
+        <footer class="site-footer">
+          <div class="footer-message">
+            <p>작업 제안이나 궁금한 점이 있다면 언제든 연락해 주세요.</p>
+            <p>2026 김리아. All rights reserved.</p>
+          </div>
+          <div class="footer-labels">
+            <p>e-mail</p>
+            <p>tel</p>
+          </div>
+          <div class="footer-values">
+            <p>buyoul01@gmail.com</p>
+            <p>+82 10-9857-1030</p>
+          </div>
+        </footer>
+      </article>
+
+      <!-- ==================== PROJECT 4 PAGE (46:147) ==================== -->
+      <article id="view-project-4" class="page-view" data-page="4" style="height: 7328px;">
+        <h1 class="proj-title" style="left: 360px; top: 176px; width: 1020px;">
+          <span>타이포그래피2</span>
+          <span>쥐구멍체</span>
+        </h1>
+
+        <span class="proj-tag" style="left: 360px; top: 388px; width: 176px;">illustration</span>
+        <span class="proj-tag" style="left: 552px; top: 388px; width: 224px;">graphic design</span>
+
+        <p class="proj-date" style="left: 360px; top: 472px;">제작기간 2025.9.1 ~ 2025.12.20</p>
+        <div class="proj-desc" style="left: 360px; top: 598px; width: 690px;">
+          <p>타이포그래피2 수업에서 쥐구멍을 주제로</p>
+          <p>타이포그래피와 dm을 제작하였습니다.</p>
+        </div>
+        <p class="proj-tools" style="left: 362px; top: 970px; width: 690px;">
+          CLIP STUDIO PAINT / Adobe Illustrator
+        </p>
+
+        <img class="abs-img" style="left: 691px; top: 105px; width: 986px; height: 986px;" src="assets/char-4.png" alt="쥐구멍체 캐릭터" />
+
+        <h2 class="works-heading" style="left: 360px; top: 1384px;">Works</h2>
+
+        <!-- 타이포그래피 -->
+        <h3 class="sub-heading" style="left: 462px; top: 1621px;">타이포그래피</h3>
+        <img class="abs-img" style="left: 462px; top: 1704px; width: 996px; height: 704px;" src="assets/p4-typo.png" alt="쥐구멍체 타이포조판" />
+
+        <!-- 포스터 & DM -->
+        <h3 class="sub-heading" style="left: 462px; top: 2586px;">포스터 &amp; DM</h3>
+        <img class="abs-img" style="left: 564px; top: 2685px; width: 384px; height: 544px;" src="assets/p4-poster-1.png" alt="쥐구멍 부끄러움 포스터" />
+        <img class="abs-img" style="left: 972px; top: 2685px; width: 384px; height: 544px;" src="assets/p4-poster-2.png" alt="첩보쥐 포스터" />
+
+        <!-- Instagram-style DM Slider (부끄러움dm11210 1, 598x598) -->
+        <div id="dm-slider" class="dm-slider-wrap">
+          <button type="button" class="dm-arrow dm-arrow-prev" aria-label="이전 슬라이드">
+            <img src="assets/arrow-left.svg" alt="이전" />
+          </button>
+
+          <div class="dm-viewport">
+            <div class="dm-track">
+              <div class="dm-slide"><img src="assets/dm/slide-1.jpg" alt="부끄러움 DM 슬라이드 1" draggable="false" /></div>
+              <div class="dm-slide"><img src="assets/dm/slide-2.jpg" alt="부끄러움 DM 슬라이드 2" draggable="false" /></div>
+              <div class="dm-slide"><img src="assets/dm/slide-3.jpg" alt="부끄러움 DM 슬라이드 3" draggable="false" /></div>
+              <div class="dm-slide"><img src="assets/dm/slide-4.jpg" alt="부끄러움 DM 슬라이드 4" draggable="false" /></div>
+            </div>
+          </div>
+
+          <button type="button" class="dm-arrow dm-arrow-next" aria-label="다음 슬라이드">
+            <img src="assets/arrow-right.svg" alt="다음" />
+          </button>
+        </div>
+
+        <!-- Long DMs -->
+        <img class="abs-img" style="left: 564px; top: 4047px; width: 588px; height: 1566px;" src="assets/p4-dm-long.png" alt="화살표 DM 합침" />
+        <img class="abs-img" style="left: 882px; top: 5655px; width: 576px; height: 1151px;" src="assets/p4-dm-spy.png" alt="첩보쥐 DM 합침" />
+
+        <footer class="site-footer">
+          <div class="footer-message">
+            <p>작업 제안이나 궁금한 점이 있다면 언제든 연락해 주세요.</p>
+            <p>2026 김리아. All rights reserved.</p>
+          </div>
+          <div class="footer-labels">
+            <p>e-mail</p>
+            <p>tel</p>
+          </div>
+          <div class="footer-values">
+            <p>buyoul01@gmail.com</p>
+            <p>+82 10-9857-1030</p>
+          </div>
+        </footer>
+      </article>
+
+      <!-- ==================== PROJECT 5 PAGE (46:174) ==================== -->
+      <article id="view-project-5" class="page-view" data-page="5" style="height: 3820px;">
+        <h1 class="proj-title" style="left: 360px; top: 116px; width: 1316px;">
+          <span>3D영상디자인2</span>
+          <span>&lt;홍수에서 살아남기</span>
+          <span>홍수시 차량대피 가이드&gt;</span>
+        </h1>
+
+        <span class="proj-tag" style="left: 360px; top: 428px; width: 176px;">animation</span>
+        <span class="proj-tag" style="left: 552px; top: 428px; width: 204px;">3D Modeling</span>
+        <span class="proj-tag" style="left: 772px; top: 428px; width: 224px;">graphic design</span>
+
+        <p class="proj-date" style="left: 360px; top: 512px;">제작기간 2025.9.1 ~ 2025.12.17</p>
+        <div class="proj-desc" style="left: 360px; top: 638px; width: 690px;">
+          <p>3D영상디자인수업에서 홍수시 차량대피 가이드를 주제로</p>
+          <p>3D애니메이션을 제작했습니다.</p>
+        </div>
+        <p class="proj-tools" style="left: 360px; top: 970px; width: 690px;">
+          Cinema 4D / Adobe Premiere / mashy AI
+        </p>
+
+        <img class="abs-img" style="left: 846px; top: 85px; width: 928px; height: 928px;" src="assets/char-5.png" alt="홍수에서 살아남기 캐릭터" />
+
+        <h2 class="works-heading" style="left: 360px; top: 1384px;">Works</h2>
+
+        <!-- 최종영상 FIRST (per updated Figma) -->
+        <h3 class="sub-heading" style="left: 462px; top: 1600px;">최종영상</h3>
+        <div class="video-player-box" style="left: 462px; top: 1672px; width: 996px; height: 585px;">
+          <iframe
+            src="https://www.youtube.com/embed/cxJMi61_Vhc?rel=0"
+            title="홍수에서 살아남기 - 홍수시 차량대피 가이드"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <a class="video-link" style="left: 462px; top: 2287px;"
+           href="https://youtu.be/cxJMi61_Vhc?si=tOUIM0SGXGRCAuZB"
+           target="_blank" rel="noopener noreferrer">
+          홍수에서 살아남기-홍수시 차량대피 가이드
+        </a>
+
+        <!-- 스토리보드 SECOND -->
+        <h3 class="sub-heading" style="left: 474px; top: 2464px;">스토리보드</h3>
+
+        <img class="abs-img" style="left: 474px; top: 2536px; width: 282px; height: 198px;" src="assets/p5-s1.png" alt="스토리보드 S#1" />
+        <div class="sb-caption" style="left: 780px; top: 2536px; width: 180px;">
+          <p>S#1</p>
+          <p class="sb-gap">&nbsp;</p>
+          <p>해가 먹구름에 가리고 비가 쏟아지기 시작</p>
+        </div>
+
+        <img class="abs-img" style="left: 984px; top: 2536px; width: 282px; height: 198px;" src="assets/p5-s2.png" alt="스토리보드 S#2" />
+        <div class="sb-caption" style="left: 1290px; top: 2536px; width: 180px;">
+          <p>S#2</p>
+          <p class="sb-gap">&nbsp;</p>
+          <p>도시에 물이 차오름</p>
+        </div>
+
+        <img class="abs-img" style="left: 474px; top: 2758px; width: 282px; height: 198px;" src="assets/p5-s3.png" alt="스토리보드 S#3" />
+        <div class="sb-caption" style="left: 780px; top: 2758px; width: 180px;">
+          <p>S#3</p>
+          <p class="sb-gap">&nbsp;</p>
+          <p>1/3정도 잠긴 자동차 바퀴</p>
+        </div>
+
+        <img class="abs-img" style="left: 984px; top: 2758px; width: 282px; height: 198px;" src="assets/p5-s5.png" alt="스토리보드 S#5" />
+        <div class="sb-caption" style="left: 1290px; top: 2758px; width: 180px;">
+          <p>S#5</p>
+          <p class="sb-gap">&nbsp;</p>
+          <p>침수된 차안에 울며 핸들을 이리저리 돌리는 사람</p>
+        </div>
+
+        <img class="abs-img" style="left: 474px; top: 2980px; width: 282px; height: 198px;" src="assets/p5-s6.png" alt="스토리보드 S#6" />
+        <div class="sb-caption" style="left: 780px; top: 2980px; width: 180px;">
+          <p>S#6</p>
+          <p class="sb-gap">&nbsp;</p>
+          <p>창문을 깸</p>
+        </div>
+
+        <img class="abs-img" style="left: 984px; top: 2980px; width: 282px; height: 198px;" src="assets/p5-s8.png" alt="스토리보드 S#8" />
+        <div class="sb-caption" style="left: 1290px; top: 2980px; width: 180px;">
+          <p>S#8</p>
+          <p class="sb-gap">&nbsp;</p>
+          <p>무사히 대피한 사람들의 따봉</p>
+        </div>
+
+        <footer class="site-footer">
+          <div class="footer-message">
+            <p>작업 제안이나 궁금한 점이 있다면 언제든 연락해 주세요.</p>
+            <p>2026 김리아. All rights reserved.</p>
+          </div>
+          <div class="footer-labels">
+            <p>e-mail</p>
+            <p>tel</p>
+          </div>
+          <div class="footer-values">
+            <p>buyoul01@gmail.com</p>
+            <p>+82 10-9857-1030</p>
+          </div>
+        </footer>
+      </article>
+
+    </div>
+  </div>
+
+  <script type="module" src="myStyle.js"></script>
+</body>
+</html>

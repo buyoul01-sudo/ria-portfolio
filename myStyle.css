@@ -1,0 +1,1043 @@
+/* 1. 폰트 설정 */
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap');
+
+@font-face {
+  font-family: 'Cafe24Ssurround';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2105_2@1.0/Cafe24Ssurround.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Cafe24SsurroundAir';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2105_2@1.0/Cafe24SsurroundAir.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LotteriaChab';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/LOTTERIACHAB.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-page: #ffffff;
+  --nav-bg: #1e2a4f;
+  --nav-text: #f1f1ae;
+  --hero-text: #eaebf1;
+  --tag-bg: #fbdbb6;
+  --btn-bg: #f0a6a6;
+  --skill-track: #ffe1d0;
+  --skill-fill: #eaa7a7;
+  --viewer-bg: #181a20;
+  --viewer-mint: #14b88a;
+  --viewer-ink: #faf8f4;
+
+  --font-bold: 'Cafe24 Ssurround OTF', 'Cafe24 Ssurround', 'Cafe24Ssurround', 'Jua', sans-serif;
+  --font-light: 'Cafe24 Ssurround air', 'Cafe24SsurroundAir', 'Noto Sans KR', sans-serif;
+  --font-display: 'LOTTERIA CHAB', 'LotteriaChab', 'Jua', sans-serif;
+  --font-nav: 'Rix X ladywatermelon OTF', 'Rix X ladywatermelon', 'Gaegu', 'Jua', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-page);
+}
+
+body {
+  background-color: var(--bg-page);
+  color: #000000;
+  font-family: var(--font-light);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 3. 상단 내비게이션 바 */
+#container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: var(--nav-bg);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-menu {
+  position: absolute;
+  top: 0;
+  right: 18.75%; /* aligns with Figma right margin 360/1920 */
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-link {
+  background: none;
+  border: none;
+  font-family: var(--font-nav);
+  font-size: 20px;
+  line-height: 28px;
+  color: var(--nav-text);
+  cursor: pointer;
+  padding: 6px 12px;
+  white-space: nowrap;
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1280px) {
+  .nav-menu {
+    right: 6%;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    right: 50%;
+    transform: translateX(50%);
+    gap: 16px;
+  }
+  .hud-title {
+    font-size: 20px;
+  }
+  .viewer-3d-status {
+    font-size: 20px;
+  }
+}
+
+/* ==================== SCALED 1920px DESIGN STAGE ==================== */
+.stage-outer {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.stage-scaler {
+  width: 1920px;
+  transform-origin: top center;
+  position: absolute;
+  top: 0;
+  left: 50%;
+}
+
+.page-view {
+  display: none;
+  position: relative;
+  width: 1920px;
+  background-color: var(--bg-page);
+}
+
+.page-view.is-active {
+  display: block;
+}
+
+/* ==================== UTILITIES ==================== */
+.abs-box {
+  position: absolute;
+}
+
+.abs-img {
+  position: absolute;
+  object-fit: cover;
+  display: block;
+}
+
+.crop-wrap {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.crop-wrap img {
+  position: absolute;
+  max-width: none;
+  display: block;
+}
+
+/* ==================== MAIN PAGE: HERO CLAW MACHINE ==================== */
+.hero-section {
+  position: relative;
+  width: 1920px;
+  height: 1164px;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  left: 0;
+  top: 84px;
+  width: 1920px;
+  height: 1080px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-bg img,
+.hero-machine img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Crane (크레인) & Doll (나인형) — sit BEHIND .hero-machine so doll hides behind machine when dropped */
+.hero-claw {
+  position: absolute;
+  left: 1278px;
+  top: -498px;
+  width: 231px;
+  height: 1080px;
+  z-index: 3;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.hero-doll {
+  position: absolute;
+  left: 1113px;
+  top: 421px;
+  width: 443px;
+  height: 452px;
+  z-index: 4;
+  pointer-events: none;
+  /* Pivot right where the claw grips the top of the doll's head */
+  transform-origin: 66% 12%;
+  will-change: transform;
+}
+
+/* Front Machine Cabinet (기계) — sits IN FRONT of crane & doll */
+.hero-machine {
+  position: absolute;
+  left: 0;
+  top: 84px;
+  width: 1920px;
+  height: 1080px;
+  z-index: 6;
+  pointer-events: none;
+}
+
+/* Hero Typography */
+.hero-year {
+  position: absolute;
+  left: 360px;
+  top: 316px;
+  width: 266px;
+  height: 105px;
+  font-family: var(--font-nav);
+  font-size: 64px;
+  line-height: 84px;
+  color: var(--hero-text);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-title {
+  position: absolute;
+  left: 360px;
+  top: 377px;
+  width: 1200px;
+  height: 156px;
+  font-family: var(--font-display);
+  font-size: 150px;
+  line-height: 168px;
+  font-weight: 400;
+  color: var(--hero-text);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-sub {
+  position: absolute;
+  top: 560px;
+  width: 237px;
+  height: 52px;
+  font-family: var(--font-nav);
+  font-size: 32px;
+  line-height: 44px;
+  text-align: center;
+  color: var(--nav-text);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-sub-1 { left: 360px; }
+.hero-sub-2 { left: 666px; }
+.hero-sub-3 { left: 948px; }
+
+/* Joystick (조이스틱) */
+.hero-joystick {
+  position: absolute;
+  left: 1356px;
+  top: 876px;
+  width: 118px;
+  height: 213px;
+  z-index: 10;
+  /* Pivot at bottom-center as requested */
+  transform-origin: 50% 100%;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  will-change: transform;
+}
+
+.hero-joystick:active,
+.hero-joystick.is-dragging {
+  cursor: grabbing;
+}
+
+/* Claw Machine Button (버튼) */
+.hero-button {
+  position: absolute;
+  left: 1509px;
+  top: 1044px;
+  width: 135px;
+  height: 86px;
+  z-index: 10;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.hero-button:active,
+.hero-button.is-pressed {
+  transform: translateY(6px);
+}
+
+/* Figma Page 3 Hint Labels (Noto Sans KR Bold 13px) */
+.figma-hint {
+  position: absolute;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1.35;
+  color: #000000;
+  white-space: nowrap;
+  user-select: none;
+}
+
+/* ==================== MAIN PAGE: ABOUT ME ==================== */
+.section-heading-64 {
+  position: absolute;
+  font-family: var(--font-bold);
+  font-size: 64px;
+  line-height: 84px;
+  color: #000;
+  font-weight: 700;
+}
+
+.about-photo {
+  position: absolute;
+  left: 462px;
+  top: 1538px;
+  width: 384px;
+  height: 384px;
+}
+
+.about-name {
+  position: absolute;
+  left: 870px;
+  top: 1685px;
+  width: 266px;
+  font-family: var(--font-bold);
+  font-size: 48px;
+  line-height: 64px;
+  color: #000;
+}
+
+.about-contact {
+  position: absolute;
+  left: 471px;
+  top: 2460px;
+  width: 380px;
+  font-family: var(--font-light);
+  font-size: 24px;
+  line-height: 38px;
+  color: #000;
+}
+
+.about-contact .contact-label {
+  font-family: var(--font-bold);
+}
+
+.about-contact .indent {
+  padding-left: 32px;
+}
+
+.about-contact .spacer {
+  height: 24px;
+}
+
+.about-intro-body {
+  position: absolute;
+  left: 872px;
+  top: 1764px;
+  font-family: var(--font-light);
+  font-size: 24px;
+  line-height: 38px;
+  white-space: nowrap;
+}
+
+.about-skill-title {
+  position: absolute;
+  left: 872px;
+  top: 2052px;
+  font-family: var(--font-bold);
+  font-size: 48px;
+  line-height: 64px;
+}
+
+.skill-icon {
+  position: absolute;
+  left: 974px;
+  width: 78px;
+  height: 78px;
+  object-fit: cover;
+}
+
+.skill-track {
+  position: absolute;
+  left: 1076px;
+  width: 384px;
+  height: 24px;
+  background-color: var(--skill-track);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.skill-fill {
+  height: 100%;
+  background-color: var(--skill-fill);
+  border-radius: 999px;
+}
+
+/* ==================== MAIN PAGE: PROJECTS CHARACTERS ==================== */
+.project-char {
+  position: absolute;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-char img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.project-char:hover {
+  transform: translateY(-10px) scale(1.04);
+  z-index: 20;
+}
+
+/* Project Hover Name Pill (Figma 70:2 & 70:3) */
+.project-label {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%) translateY(8px);
+  height: 48px;
+  padding: 0 26px;
+  background-color: var(--tag-bg);
+  border-radius: 141px;
+  font-family: var(--font-bold);
+  font-size: 24px;
+  line-height: 48px;
+  color: #000000;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.project-char:hover .project-label {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* ==================== FOOTER (Figma 72:18) ==================== */
+.site-footer {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 1920px;
+  height: 312px;
+  background-color: var(--btn-bg);
+  color: #ffffff;
+}
+
+.footer-message {
+  position: absolute;
+  left: 360px;
+  top: 41px;
+  width: 729px;
+  font-family: var(--font-bold);
+  font-size: 24px;
+  line-height: 38px;
+}
+
+.footer-labels {
+  position: absolute;
+  left: 360px;
+  top: 168px;
+  width: 282px;
+  font-family: var(--font-light);
+  font-size: 24px;
+  line-height: 38px;
+}
+
+.footer-values {
+  position: absolute;
+  left: 564px;
+  top: 168px;
+  width: 282px;
+  font-family: var(--font-light);
+  font-size: 24px;
+  line-height: 38px;
+  text-align: right;
+}
+
+.char-5 {
+  left: 482px;
+  top: 3023px;
+  width: 589.868px;
+  height: 589.868px;
+}
+
+.char-5-inner {
+  display: block;
+  width: 573.732px;
+  height: 573.732px;
+  transform: rotate(1.63deg);
+}
+
+.char-3 {
+  left: 1114px;
+  top: 2969px;
+  width: 395px;
+  height: 395px;
+}
+
+.char-4 {
+  left: 972px;
+  top: 3494px;
+  width: 311px;
+  height: 311px;
+  z-index: 6;
+}
+
+.char-2 {
+  left: 316px;
+  top: 3491px;
+  width: 832px;
+  height: 1177px;
+  z-index: 2;
+}
+
+.char-1 {
+  left: 1050px;
+  top: 4016px;
+  width: 522px;
+  height: 669px;
+  z-index: 5;
+}
+
+/* ==================== PROJECT PAGES SHARED STYLES ==================== */
+.proj-title {
+  position: absolute;
+  font-family: var(--font-bold);
+  font-size: 64px;
+  line-height: 84px;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+}
+
+.proj-tag {
+  position: absolute;
+  height: 48px;
+  background-color: var(--tag-bg);
+  border-radius: 141px;
+  font-family: var(--font-bold);
+  font-size: 24px;
+  line-height: 48px;
+  text-align: center;
+  color: #000;
+}
+
+.proj-date {
+  position: absolute;
+  font-family: var(--font-bold);
+  font-size: 24px;
+  line-height: 34px;
+  color: #000;
+}
+
+.proj-desc {
+  position: absolute;
+  font-family: var(--font-light);
+  font-size: 24px;
+  line-height: 38px;
+  color: #000;
+  word-break: keep-all;
+}
+
+.proj-tools {
+  position: absolute;
+  font-family: var(--font-bold);
+  font-size: 24px;
+  line-height: 38px;
+  color: #000;
+}
+
+.works-heading {
+  position: absolute;
+  font-family: var(--font-bold);
+  font-size: 48px;
+  line-height: 64px;
+  color: #000;
+}
+
+.sub-heading {
+  position: absolute;
+  font-family: var(--font-bold);
+  font-size: 24px;
+  line-height: 34px;
+  color: #000;
+}
+
+.body-caption {
+  position: absolute;
+  font-family: var(--font-light);
+  font-size: 24px;
+  line-height: 38px;
+  color: #000;
+  word-break: keep-all;
+}
+
+.download-btn {
+  position: absolute;
+  width: 265px;
+  height: 81px;
+  background-color: var(--btn-bg);
+  border-radius: 141px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-bold);
+  font-size: 24px;
+  line-height: 34px;
+  color: #000;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.download-btn:hover {
+  transform: translateY(-3px);
+  background-color: #ec9292;
+}
+
+/* ==================== PAGE 1: 3D MODEL VIEWERS ==================== */
+.viewer-3d-box {
+  position: absolute;
+  background-color: var(--viewer-bg);
+  border: 1.5px solid var(--viewer-mint);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.viewer-3d-rounded {
+  border-radius: 24px;
+}
+
+.viewer-3d-hud {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px 10px;
+  pointer-events: auto;
+}
+
+.hud-title {
+  font-family: 'Noto Sans KR', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--viewer-ink);
+  user-select: none;
+}
+
+.hud-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--viewer-mint);
+}
+
+.hud-controls button {
+  background: none;
+  border: none;
+  color: var(--viewer-mint);
+  font: inherit;
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.hud-controls button:hover {
+  background-color: rgba(20, 184, 138, 0.18);
+  color: #ffffff;
+}
+
+.viewer-3d-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  cursor: grab;
+  touch-action: none;
+}
+
+.viewer-3d-canvas:active {
+  cursor: grabbing;
+}
+
+.viewer-3d-status {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  transform: translate(-50%, -50%);
+  z-index: 4;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 14px;
+  color: rgba(250, 248, 244, 0.78);
+  background: rgba(24, 26, 32, 0.72);
+  padding: 8px 16px;
+  border-radius: 999px;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.viewer-3d-status.is-hidden {
+  opacity: 0;
+}
+
+/* ==================== PAGE 2: DRAGGABLE 2X CENTER CAROUSEL ==================== */
+.carousel-caption {
+  position: absolute;
+  font-family: var(--font-light);
+  font-size: 24px;
+  line-height: 38px;
+  color: #000;
+}
+
+.center-carousel {
+  position: absolute;
+  left: 0;
+  width: 1920px;
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.center-carousel.is-dragging {
+  cursor: grabbing;
+}
+
+.carousel-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.carousel-item {
+  position: absolute;
+  bottom: 40px;
+  left: 0;
+  transform-origin: center bottom;
+  will-change: transform;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.carousel-item img,
+.carousel-item video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  display: block;
+}
+
+.carousel-video {
+  opacity: 0;
+  mix-blend-mode: multiply;
+  transition: opacity 0.2s ease;
+}
+
+.carousel-active-img {
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+
+.carousel-item.is-active-media .carousel-thumb {
+  opacity: 0;
+}
+
+.carousel-item.is-active-media .carousel-video {
+  opacity: 1;
+}
+
+.carousel-item.is-active-media .carousel-active-img {
+  opacity: 1;
+  animation: saw-vibrate 0.09s linear infinite;
+}
+
+@keyframes saw-vibrate {
+  0% { transform: translateX(0px); }
+  25% { transform: translateX(-3px); }
+  50% { transform: translateX(0px); }
+  75% { transform: translateX(3px); }
+  100% { transform: translateX(0px); }
+}
+
+/* ==================== PAGE 3: HOVER 2X NON-OVERLAPPING GRID ==================== */
+.sticker-grid {
+  position: absolute;
+  left: 462px;
+  top: 1698px;
+  width: 996px;
+  display: grid;
+  grid-template-columns: repeat(5, 180px);
+  grid-template-rows: repeat(2, 180px);
+  gap: 24px;
+  grid-auto-flow: dense;
+}
+
+.sticker-card {
+  position: relative;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.sticker-card.is-expanded {
+  grid-column: span 2;
+  grid-row: 1 / span 2;
+}
+
+.sticker-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+}
+
+.p3-mockup-section {
+  position: absolute;
+  left: 462px;
+  top: 2235px;
+  width: 998.224px;
+  transition: top 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sub-heading-flow {
+  font-family: var(--font-bold);
+  font-size: 24px;
+  line-height: 34px;
+  color: #000;
+  margin-bottom: 92px;
+}
+
+.p3-mockup-frame {
+  width: 998.224px;
+  height: 562px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.p3-mockup-img {
+  width: 562px;
+  height: 998.224px;
+  object-fit: cover;
+  transform: rotate(-90deg);
+  display: block;
+}
+
+/* ==================== PAGE 4: INSTAGRAM-STYLE DM SLIDER (598x598) ==================== */
+.dm-slider-wrap {
+  position: absolute;
+  left: 564px;
+  top: 3361px;
+  width: 792px;
+  height: 598px;
+}
+
+.dm-viewport {
+  position: absolute;
+  left: 98px; /* 564 + 98 = 662px matching Figma */
+  top: 0;
+  width: 598px;
+  height: 598px;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.dm-viewport:active {
+  cursor: grabbing;
+}
+
+.dm-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dm-track.is-dragging {
+  transition: none;
+}
+
+.dm-slide {
+  flex: 0 0 598px;
+  width: 598px;
+  height: 598px;
+}
+
+.dm-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+.dm-arrow {
+  position: absolute;
+  top: 236px; /* 3361 + 236 = 3597 matching Figma */
+  width: 82px;
+  height: 126px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.dm-arrow:hover {
+  transform: scale(1.08);
+}
+
+.dm-arrow:disabled {
+  opacity: 0.25;
+  cursor: default;
+  transform: none;
+}
+
+.dm-arrow-prev {
+  left: 0; /* 564px */
+}
+
+.dm-arrow-prev img {
+  width: 126px;
+  height: 82px;
+  transform: rotate(-90deg);
+}
+
+.dm-arrow-next {
+  left: 710px; /* 564 + 710 = 1274px */
+}
+
+.dm-arrow-next img {
+  width: 126px;
+  height: 82px;
+  transform: rotate(90deg);
+}
+
+/* ==================== PAGE 5: STORYBOARD & VIDEO ==================== */
+.sb-caption {
+  position: absolute;
+  font-family: var(--font-light);
+  font-size: 24px;
+  line-height: 38px;
+  color: #000;
+  word-break: keep-all;
+}
+
+.sb-gap {
+  height: 16px;
+}
+
+.video-player-box {
+  position: absolute;
+  background-color: #d9d9d9;
+  overflow: hidden;
+}
+
+.video-player-box iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.video-link {
+  position: absolute;
+  font-family: var(--font-light);
+  font-size: 24px;
+  line-height: 38px;
+  color: #000;
+  text-decoration: underline;
+  text-underline-position: from-font;
+}
+
+.video-link:hover {
+  color: #1e2a4f;
+}
